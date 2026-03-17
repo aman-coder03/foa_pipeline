@@ -1,0 +1,32 @@
+{
+  "foa_id": "PD-23-277Y",
+  "title": "Research Infrastructure in the Social and Behavioral Sciences",
+  "agency": "U.S. National Science Foundation",
+  "open_date": "2023-10-05",
+  "close_date": "",
+  "eligibility": "Miscellaneous, Unrestricted",
+  "program_description": "The Research Infrastructure in the Social and Behavioral Sciences Program (RISBS) supports projects that create computational tools and data to facilitate basic research in the social and behavioral sciences that can lead to improved health, prosperity and security.\n\n\nProjects should be aimed at creating computational tools and data to enable research by social scientists. Examples include, but are not limited to, data collection or assembly efforts that result in new resources for a community of researchers or software platforms that facilitate data collection efforts by others. RISBS does not...",
+  "award_range_min": "400000",
+  "award_range_max": "2000000",
+  "source_url": "https://simpler.grants.gov/opportunity/b14b3c3b-fdee-4eac-a25f-1d3046b063af",
+  "tags_research_domains": [
+    "biomedical",
+    "computer_science",
+    "engineering",
+    "social_science"
+  ],
+  "tags_methods": [
+    "computational_modeling",
+    "data_collection",
+    "experimental"
+  ],
+  "tags_populations": [
+    "general_public",
+    "researchers_academics"
+  ],
+  "tags_sponsor_themes": [
+    "basic_research",
+    "infrastructure"
+  ],
+  "ingested_at": "2026-03-17T05:43:33.908425Z"
+}
